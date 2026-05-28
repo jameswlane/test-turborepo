@@ -9,7 +9,7 @@
     "mod": "turbo mod"
   },
   "devDependencies": {
-    "turbo": "^2.5.8"
+    "turbo": "^2.9.14"
   },
   "packageManager": "pnpm@10.17.0",
   "engines": {
